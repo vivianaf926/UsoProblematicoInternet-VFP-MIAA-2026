@@ -3,7 +3,7 @@
 **Universidad Icesi · Especialización en Inteligencia Artificial Aplicada**  
 **Asignatura:** Proyecto I de Innovación IA  
 **Autora:** [Viviana Fernández Payán](https://github.com/vivianaf926)  
-**Estado:** formulación, EDA tabular y experimentos de referencia documentados.
+**Estado:** entregas 1, 2 y 3 documentadas; evaluación final interna ejecutada y reproducible.
 
 ## Resumen del proyecto
 
@@ -21,6 +21,7 @@ El propósito es **académico y exploratorio**. El análisis estima niveles de s
 | [**Referencias bibliográficas**](docs/referencias.md) | Fuentes científicas y técnicas con autores, datos editoriales y vínculos directos verificables. |
 | [**Anexo. Bitácora de revisión bibliográfica**](docs/bitacora_bibliografica.md) | Criterio de verificación y cambios entre versiones de la bibliografía. |
 | [**Entrega 2 — EDA y experimentos de referencia**](entrega_2/EDA_PIU_Viviana.ipynb) | Cohorte, calidad y selección de variables, hipótesis, modelos, comparaciones de predictores y errores por categoría. |
+| [**Entrega 3 — Evaluación final ejecutada**](entrega_3/README.md) | Notebook con salidas, validación cruzada anidada, comparación B/C, resultados y protocolo metodológico. |
 
 ## Datos y fuente
 
@@ -44,10 +45,12 @@ La explicación detallada de la metodología y sus criterios está en la [primer
 
 El [notebook de la segunda entrega](entrega_2/EDA_PIU_Viviana.ipynb) incluye código, resultados agregados e instrucciones de reproducción. Entre los 3.798 participantes de 5 a 17 años, 2.652 tienen `sii` observado y 30 pertenecen a la categoría severa. Comparé la clase mayoritaria, la regresión logística multinomial y el bosque aleatorio en cinco pliegues estratificados con tres repeticiones. El mayor QWK medio fue **0,407** en validación interna. El cuaderno documenta la sensibilidad por clase y el costo en falsos positivos al ponderar las clases.
 
+La [tercera entrega](entrega_3/README.md) incorpora una evaluación anidada de 5 pliegues externos y 3 internos sobre la misma cohorte. El QWK global máximo fue **0,413**, con Random Forest fijo balanceado, aunque identificó solo 3/30 casos severos. Los resultados agregados y los contrastes H1/H2 se encuentran en el [notebook final](entrega_3/Notebook_Final_PIU_Viviana.ipynb) y el [archivo de resultados](entrega_3/resultados_piu_viviana.json). No se reclama validación externa ni utilidad clínica.
+
 ## Limitaciones y uso responsable
 
 Los resultados se interpretan teniendo en cuenta el desbalance de categorías, los valores faltantes, la oportunidad temporal de las mediciones y los posibles sesgos de selección. La validación interna no garantiza generalización clínica. Cabe anotar que este trabajo no reemplaza la valoración de profesionales de salud mental ni permite recomendaciones individuales automatizadas.
 
 ---
 
-**Inicio de lectura:** [Entrega 1](entrega_1/README.md) · [Entrega 2](entrega_2/EDA_PIU_Viviana.ipynb) · [Referencias](docs/referencias.md) · [Bitácora bibliográfica](docs/bitacora_bibliografica.md).
+**Inicio de lectura:** [Entrega 1](entrega_1/README.md) · [Entrega 2](entrega_2/EDA_PIU_Viviana.ipynb) · [Entrega 3](entrega_3/README.md) · [Referencias](docs/referencias.md) · [Bitácora bibliográfica](docs/bitacora_bibliografica.md).

@@ -1,0 +1,272 @@
+{
+  "estado": "EJECUCION_COMPLETA",
+  "fuente_verificada": true,
+  "huellas_archivos": {
+    "train.csv": "f3d32a58301631ba3897668fc167bcc6233b005e41c35c46a75586976d0737d7",
+    "data_dictionary.csv": "b02dc663e565a6241f598b53d02692a685198852bd4b152f61a1f4a5231867a4"
+  },
+  "fuente": "Child Mind Institute — Problematic Internet Use (Kaggle)",
+  "archivo_sha256": "f3d32a58301631ba3897668fc167bcc6233b005e41c35c46a75586976d0737d7",
+  "n_muestra": 2652,
+  "casos_severos": 30,
+  "n_pliegues_externos": 5,
+  "n_pliegues_internos": 3,
+  "modelos": [
+    {
+      "Modelo": "Random Forest fijo balanceado",
+      "QWK": 0.4128117918939739,
+      "F1 macro": 0.3710850422672937,
+      "MAE ordinal": 0.5399698340874811,
+      "Brier": 0.5399474735130994,
+      "Log-loss": 0.9459681398559191,
+      "Severos detectados": 3,
+      "Severos n": 30,
+      "Falsas alertas severas": 35,
+      "Sensibilidad 3": 0.1,
+      "Precisión 3": 0.07894736842105263
+    },
+    {
+      "Modelo": "Random Forest optimizado",
+      "QWK": 0.40930480269720126,
+      "F1 macro": 0.3826810728903009,
+      "MAE ordinal": 0.5377073906485671,
+      "Brier": 0.5397045341707121,
+      "Log-loss": 0.9451707209225482,
+      "Severos detectados": 4,
+      "Severos n": 30,
+      "Falsas alertas severas": 33,
+      "Sensibilidad 3": 0.13333333333333333,
+      "Precisión 3": 0.10810810810810811
+    },
+    {
+      "Modelo": "Logística optimizada",
+      "QWK": 0.3965512311721582,
+      "F1 macro": 0.35431114947486164,
+      "MAE ordinal": 0.6572398190045249,
+      "Brier": 0.5982109969108885,
+      "Log-loss": 1.1070105962148027,
+      "Severos detectados": 16,
+      "Severos n": 30,
+      "Falsas alertas severas": 275,
+      "Sensibilidad 3": 0.5333333333333333,
+      "Precisión 3": 0.054982817869415807
+    },
+    {
+      "Modelo": "Boosting por histogramas",
+      "QWK": 0.3907915557793282,
+      "F1 macro": 0.3754028284353761,
+      "MAE ordinal": 0.555052790346908,
+      "Brier": 0.5759221698225522,
+      "Log-loss": 1.01329745371579,
+      "Severos detectados": 3,
+      "Severos n": 30,
+      "Falsas alertas severas": 32,
+      "Sensibilidad 3": 0.1,
+      "Precisión 3": 0.08571428571428572
+    },
+    {
+      "Modelo": "Ordinal acumulativo",
+      "QWK": 0.3564241318714152,
+      "F1 macro": 0.30169066212790135,
+      "MAE ordinal": 0.6451734539969834,
+      "Brier": 0.6023684149270001,
+      "Log-loss": 1.9390059745866473,
+      "Severos detectados": 12,
+      "Severos n": 30,
+      "Falsas alertas severas": 295,
+      "Sensibilidad 3": 0.4,
+      "Precisión 3": 0.03908794788273615
+    },
+    {
+      "Modelo": "Clase mayoritaria",
+      "QWK": 0,
+      "F1 macro": 0.1853345989558614,
+      "MAE ordinal": 0.5693815987933635,
+      "Brier": 0.822021116135475,
+      "Log-loss": 11.356641408887661,
+      "Severos detectados": 0,
+      "Severos n": 30,
+      "Falsas alertas severas": 0,
+      "Sensibilidad 3": 0,
+      "Precisión 3": 0
+    }
+  ],
+  "contrastes": [
+    {
+      "Hipótesis": "H1 · C frente a B",
+      "Modelo evaluado": "Random Forest optimizado",
+      "Referencia": "Random Forest optimizado · B",
+      "QWK evaluado": 0.40930480269720126,
+      "QWK referencia": 0.3172987033054765,
+      "ΔQWK": 0.09200609939172477,
+      "IC95 inferior": 0.058610474639687396,
+      "IC95 superior": 0.12722027961905627,
+      "Pliegues con mejora": 5,
+      "Pliegues externos": 5
+    },
+    {
+      "Hipótesis": "H2 · optimizado frente a fijo",
+      "Modelo evaluado": "Random Forest optimizado",
+      "Referencia": "Random Forest fijo balanceado",
+      "QWK evaluado": 0.40930480269720126,
+      "QWK referencia": 0.4128117918939739,
+      "ΔQWK": -0.003506989196772614,
+      "IC95 inferior": -0.02209367815425054,
+      "IC95 superior": 0.014370596524769593,
+      "Pliegues con mejora": 3,
+      "Pliegues externos": 5
+    }
+  ],
+  "calibracion": [
+    {
+      "Modelo": "Logística optimizada",
+      "QWK": 0.3965512311721582,
+      "F1 macro": 0.35431114947486164,
+      "MAE ordinal": 0.6572398190045249,
+      "Brier": 0.5982109969108885,
+      "Log-loss": 1.1070105962148027,
+      "Severos detectados": 16,
+      "Severos n": 30,
+      "Falsas alertas severas": 275,
+      "Sensibilidad 3": 0.5333333333333333,
+      "Precisión 3": 0.054982817869415807
+    },
+    {
+      "Modelo": "Logística calibrada",
+      "QWK": 0.1570620183803345,
+      "F1 macro": 0.23250556914874193,
+      "MAE ordinal": 0.5192307692307693,
+      "Brier": 0.5185673992429582,
+      "Log-loss": 0.9103893894272674,
+      "Severos detectados": 0,
+      "Severos n": 30,
+      "Falsas alertas severas": 0,
+      "Sensibilidad 3": 0,
+      "Precisión 3": 0
+    }
+  ],
+  "robustez": [
+    {
+      "Dimensión": "Edad",
+      "Grupo": "5–12",
+      "Modelo": "Random Forest fijo balanceado",
+      "n": 2070,
+      "n severos": 6,
+      "QWK": 0.3580787108641731,
+      "Severos detectados": 0,
+      "Falsas alertas": 5
+    },
+    {
+      "Dimensión": "Edad",
+      "Grupo": "5–12",
+      "Modelo": "Logística optimizada",
+      "n": 2070,
+      "n severos": 6,
+      "QWK": 0.3893241076931293,
+      "Severos detectados": 2,
+      "Falsas alertas": 42
+    },
+    {
+      "Dimensión": "Edad",
+      "Grupo": "13–17",
+      "Modelo": "Random Forest fijo balanceado",
+      "n": 582,
+      "n severos": 24,
+      "QWK": 0.15640667098666483,
+      "Severos detectados": 3,
+      "Falsas alertas": 30
+    },
+    {
+      "Dimensión": "Edad",
+      "Grupo": "13–17",
+      "Modelo": "Logística optimizada",
+      "n": 582,
+      "n severos": 24,
+      "QWK": 0.10367173336177216,
+      "Severos detectados": 14,
+      "Falsas alertas": 233
+    },
+    {
+      "Dimensión": "Sexo registrado",
+      "Grupo": "0",
+      "Modelo": "Random Forest fijo balanceado",
+      "n": 1688,
+      "n severos": 24,
+      "QWK": 0.3984285335016302,
+      "Severos detectados": 3,
+      "Falsas alertas": 29
+    },
+    {
+      "Dimensión": "Sexo registrado",
+      "Grupo": "0",
+      "Modelo": "Logística optimizada",
+      "n": 1688,
+      "n severos": 24,
+      "QWK": 0.38368755515950503,
+      "Severos detectados": 13,
+      "Falsas alertas": 205
+    },
+    {
+      "Dimensión": "Sexo registrado",
+      "Grupo": "1",
+      "Modelo": "Random Forest fijo balanceado",
+      "n": 964,
+      "n severos": 6,
+      "QWK": 0.42296372241381097,
+      "Severos detectados": 0,
+      "Falsas alertas": 6
+    },
+    {
+      "Dimensión": "Sexo registrado",
+      "Grupo": "1",
+      "Modelo": "Logística optimizada",
+      "n": 964,
+      "n severos": 6,
+      "QWK": 0.3963589486850909,
+      "Severos detectados": 3,
+      "Falsas alertas": 70
+    }
+  ],
+  "importancia": [
+    {
+      "Variable": "Basic_Demos-Age",
+      "Disminución QWK": 0.14945231868475814,
+      "DE": 0.034675198671414796
+    },
+    {
+      "Variable": "SDS-SDS_Total_T",
+      "Disminución QWK": 0.08762651607358703,
+      "DE": 0.03476691432554965
+    },
+    {
+      "Variable": "PreInt_EduHx-computerinternet_hoursday",
+      "Disminución QWK": 0.055101532407846494,
+      "DE": 0.007250610028559156
+    },
+    {
+      "Variable": "Basic_Demos-Sex",
+      "Disminución QWK": 0.020786877585375705,
+      "DE": 0.02163947234393185
+    },
+    {
+      "Variable": "Physical-Diastolic_BP",
+      "Disminución QWK": -0.008718887347272568,
+      "DE": 0.010314194592321092
+    },
+    {
+      "Variable": "Physical-HeartRate",
+      "Disminución QWK": -0.014228373591165784,
+      "DE": 0.009120828580941688
+    },
+    {
+      "Variable": "Physical-Systolic_BP",
+      "Disminución QWK": -0.014429020321476273,
+      "DE": 0.014660327930937148
+    },
+    {
+      "Variable": "Physical-BMI",
+      "Disminución QWK": -0.017035286730733148,
+      "DE": 0.013020658183267792
+    }
+  ]
+}
